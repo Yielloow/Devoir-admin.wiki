@@ -26,6 +26,8 @@ Commandes Linux :
 * ssh : Se connecter à une machine distante via Secure Shell
 * scp : Copier des fichiers entre des hôtes sur un réseau
 * sftp : Protocole de transfert de fichiers sécurisé
+* ifconfig : voir toutes les infos pertinentes
+* ip addr : voir son IP
 * ping : Vérifier la connectivité réseau en envoyant des paquets ICMP
 * arp : Afficher et modifier la table ARP
 * route : Afficher et manipuler la table de routage IP
