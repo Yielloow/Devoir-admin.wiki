@@ -1,23 +1,23 @@
 Commandes Linux : 
 
-* cd : changer de répertoire
-* ls : fichier dans le répertoire
-* mkdir : créer un dossier
-* touch : créer un fichier
-* cp : copie les fichiers et les répertoires
-* rm : supprimer les fichiers
-* rmdir : supprimer les dossiers
-* chmod : permet l'attribution de droits d'accès
-* su : prendre l'identité d'un autre utilisateur
-* umask : définit le masque de création de fichiers
-* systemd : système d'initialisation et de gestion du fichier
-* mv : renommer fichier
-* pwd : affiche le chemin absolu du répertoire courant
-* ps :  afficher des informations sur les processus en cours d'exécution
+* cd : Changer de répertoire
+* ls : Fichier dans le répertoire
+* mkdir : Créer un dossier
+* touch : Créer un fichier
+* cp : Copie les fichiers et les répertoires
+* rm : Supprimer les fichiers
+* rmdir : Supprimer les dossiers
+* chmod : Permet l'attribution de droits d'accès
+* su : Prendre l'identité d'un autre utilisateur
+* umask : Définit le masque de création de fichiers
+* systemd : Système d'initialisation et de gestion du fichier
+* mv : Renommer fichier
+* pwd : Affiche le chemin absolu du répertoire courant
+* ps : Afficher des informations sur les processus en cours d'exécution
 * man : Afficher le manuel d'une commande
-* cat : afficher le contenu, concaténer et créer de fichiers
-* tail : afficher les dernières lignes d'un fichier texte
-* nano : éditer un texte
+* cat : Afficher le contenu, concaténer et créer de fichiers
+* tail : Afficher les dernières lignes d'un fichier texte
+* nano : Editer un texte
 * grep  : Rechercher des chaînes de caractères dans un fichier
 * systemctl : Gérer les services et units de systemd
 * journalctl : Afficher les journaux système de systemd
