@@ -8,6 +8,7 @@ Commandes Linux :
 * rm : Supprimer les fichiers
 * rmdir : Supprimer les dossiers
 * chmod : Permet l'attribution de droits d'accès
+* sudo : Exécuter une commande en tant qu'un autre utilisateur
 * su : Prendre l'identité d'un autre utilisateur
 * umask : Définit le masque de création de fichiers
 * systemd : Système d'initialisation et de gestion du fichier
@@ -22,7 +23,6 @@ Commandes Linux :
 * systemctl : Gérer les services et units de systemd
 * journalctl : Afficher les journaux système de systemd
 * echo : Afficher ou envoyer une chaîne de caractères vers une sortie
-* sudo : Exécuter une commande en tant qu'un autre utilisateur (souvent root)
 * ssh : Se connecter à une machine distante via Secure Shell
 * scp : Copier des fichiers entre des hôtes sur un réseau
 * sftp : Protocole de transfert de fichiers sécurisé
