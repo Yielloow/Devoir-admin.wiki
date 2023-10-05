@@ -28,8 +28,9 @@ Commandes Linux :
 * sftp : Protocole de transfert de fichiers sécurisé
 * ifconfig : voir toutes les infos pertinentes
 * ip addr : voir son IP
-* ping : Vérifier la connectivité réseau en envoyant des paquets ICMP
+* ping : Vérifier la connectivité réseau
 * arp : Afficher et modifier la table ARP
 * route : Afficher et manipuler la table de routage IP
 * traceroute : Afficher la route des paquets à travers un réseau IP
 * netstat : Afficher les connexions réseau, les tables de routage et d'autres informations réseau
+* apt-get : Outil de gestion des paquets
